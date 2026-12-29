@@ -1,57 +1,23 @@
- 
-# Olá, eu sou Nicolas Diotto 👋
+# Nicolas Diotto Renz
 
-Sou engenheiro de software. Tenho experiência sólida em projetos web de diferentes segmentos e tamanhos.
+Engenheiro de software pleno na [Cogna Educação](https://www.cogna.com.br/). Trabalho com **TypeScript, React, Next.js e Node.js** desde 2022, em aplicações para educação, indústria e comércio.
 
-## 🚀 Sobre mim
+Na Bertic, desenvolvi a interface dos coletores de dados que a equipe usava em campo. O tempo de coleta caiu 40%. Hoje, além do trabalho na Cogna, desenvolvo integrações para lojas virtuais. Uma delas conecta a FarMake ao Bling para manter o estoque em dia, inclusive quando uma venda é estornada.
 
-- 💻 Desenvolvedor Full Stack com foco em Node.js, TypeScript, NextJs e NodeJs
-- 🏢 Experiência em empresas de tecnologia, consultorias e startups
-- 🛠️ Forte atuação em arquitetura de sistemas, APIs REST, microsserviços e integrações
-- 📈 DevOps, Cloud Computing (AWS, Azure) e boas práticas de engenharia de software
-- 🤝 Gosto de compartilhar conhecimento, colaborar em equipe e aprender coisas novas
+## Dois projetos para testar
 
-## 🧰 Principais Tecnologias
+### [No Passe](https://no-passe-diotto.vercel.app/demo/pedidos) · Gestão de pedidos
 
-- **Linguagens:** JavaScript, TypeScript, Python, SQL, Java, Rust
-- **Frameworks:** Node.js, React, Next.js, Fastify, Express, NestJs, Svelte
-- **Banco de Dados:** PostgreSQL, MongoDB, MySQL
-- **DevOps:** Docker, CI/CD, AWS, Nginx
-- **Ferramentas:** Git, GitHub Actions, Jira, Trello
+Abra uma comanda de balcão e depois uma de entrega. Os caminhos mudam quando a cozinha termina o preparo. No banco, o PostgreSQL recalcula itens, adicionais e frete antes de registrar a venda.
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Rust" width="30" />   
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="30"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" alt="Azure" width="30"/>
-</p>
+[Testar sem cadastro](https://no-passe-diotto.vercel.app/demo/pedidos) · [Código](https://github.com/Diottodev/no-passe) · [Testes de preços e isolamento dos dados](https://github.com/Diottodev/no-passe/blob/main/tests/storefront.test.mjs)
 
-## 📫 Contato
- 
-<p align="left">
-  <a href="https://www.linkedin.com/in/diottodev/" target="_blank" style="margin-right:0.5rem;">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="30"/>
-  </a>
- 
-  <a href="mailto:nicodiottodev@gmail.com" style="margin-right:0.5rem;">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  
-  <a href="https://gitlab.com/Diottodev" target="_blank">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" alt="GitLab" width="30"/>
-  </a>
-</p>
+### [Runic](https://runic.nicodiotto.work/) · Ferramentas para desenvolvedores
 
----
+Reuni mais de 300 skills em um catálogo que o editor consulta pelo protocolo MCP. Uma busca por `code-review`, por exemplo, devolve uma lista curta. O editor carrega o texto completo só da skill escolhida.
 
+[Explorar catálogo](https://runic.nicodiotto.work/) · [Servidor em TypeScript](https://github.com/Diottodev/runic/blob/main/src/index.ts) · [Testes de integração](https://github.com/Diottodev/runic/blob/main/tests/catalog.test.ts)
 
+## Contato
+
+[Portfólio](https://diottodev.github.io/nrdev/#trabalhos) · [LinkedIn](https://www.linkedin.com/in/diottodev/) · [nicodiottodev@gmail.com](mailto:nicodiottodev@gmail.com)
